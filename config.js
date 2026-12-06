@@ -1,0 +1,1 @@
+window.BUSINESS = { phone: '917003989780', whatsapp: '917003989780', mapsUrl: 'https://share.google/Z3RQsqijy3V7L6qt0', reviewsUrl: 'https://share.google/Z3RQsqijy3V7L6qt0', writeReviewUrl: '', hours: 'Open 24 hours', websiteUrl: '', rating: null, reviewCount: null, testimonials: [] };
